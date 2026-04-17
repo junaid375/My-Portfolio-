@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Junaid Ali Creative Studio</title>
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <nav>
+      <h2>Junaid Studio</h2>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#portfolio">Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <h1>I Design & Print Creative Products</h1>
+      <p>T-Shirts | Mugs | Video Editing | Thumbnails</p>
+      <button onclick="scrollToContact()">Hire Me</button>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="services">
+      <h2>My Services</h2>
+
+      <div class="service-box">
+        <h3>T-Shirt Design & Printing</h3>
+        <p>Custom stylish t-shirt designs with high quality printing.</p>
+      </div>
+
+      <div class="service-box">
+        <h3>Mug Printing</h3>
+        <p>Personalized mugs with photos & quotes.</p>
+      </div>
+
+      <div class="service-box">
+        <h3>Photo & Video Editing</h3>
+        <p>Professional editing for social media.</p>
+      </div>
+
+      <div class="service-box">
+        <h3>YouTube Thumbnails</h3>
+        <p>Attractive thumbnails to increase views.</p>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="portfolio">
+      <h2>My Work</h2>
+      <img src="https://via.placeholder.com/200" alt="" />
+      <img src="https://via.placeholder.com/200" alt="" />
+      <img src="https://via.placeholder.com/200" alt="" />
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+      <h2>Contact Me</h2>
+
+      <input type="text" placeholder="Your Name" /><br />
+      <input type="email" placeholder="Your Email" /><br />
+      <textarea placeholder="Your Message"></textarea><br />
+
+      <button onclick="sendMessage()">Send Message</button>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>© 2026 Junaid Creative Studio</p>
+      <!-- FLOATING BUTTONS -->
+
+      <!-- WhatsApp Button -->
+      <a href="https://wa.me/+923294086307" target="_blank" class="whatsapp-btn"
+        >💬</a
+      >
+
+      <!-- Call Button -->
+      <a href="tel:+923294086307" class="call-btn">📞</a>
+
+      <!-- Back to Top -->
+      <button onclick="scrollToTop()" class="top-btn">⬆</button>
+    </footer>
+
+    <!-- Link JS -->
+    <script src="script.js"></script>
+  </body>
+</html>
